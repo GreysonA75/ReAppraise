@@ -6,14 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0690D23B2F147523000357BF /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 0690D23A2F147523000357BF /* FirebaseCore */; };
+		0690D23D2F147523000357BF /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = 0690D23C2F147523000357BF /* FirebaseFunctions */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		06C402352F11E82D00FAE47B /* DonatePrice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DonatePrice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		06C402352F11E82D00FAE47B /* ReAppraise.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReAppraise.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		06C402372F11E82D00FAE47B /* DonatePrice */ = {
+		06C402372F11E82D00FAE47B /* ReAppraise */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DonatePrice;
+			path = ReAppraise;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +28,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0690D23B2F147523000357BF /* FirebaseCore in Frameworks */,
+				0690D23D2F147523000357BF /* FirebaseFunctions in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +39,7 @@
 		06C4022C2F11E82D00FAE47B = {
 			isa = PBXGroup;
 			children = (
-				06C402372F11E82D00FAE47B /* DonatePrice */,
+				06C402372F11E82D00FAE47B /* ReAppraise */,
 				06C402362F11E82D00FAE47B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +47,7 @@
 		06C402362F11E82D00FAE47B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				06C402352F11E82D00FAE47B /* DonatePrice.app */,
+				06C402352F11E82D00FAE47B /* ReAppraise.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +55,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		06C402342F11E82D00FAE47B /* DonatePrice */ = {
+		06C402342F11E82D00FAE47B /* ReAppraise */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 06C402402F11E82E00FAE47B /* Build configuration list for PBXNativeTarget "DonatePrice" */;
+			buildConfigurationList = 06C402402F11E82E00FAE47B /* Build configuration list for PBXNativeTarget "ReAppraise" */;
 			buildPhases = (
 				06C402312F11E82D00FAE47B /* Sources */,
 				06C402322F11E82D00FAE47B /* Frameworks */,
@@ -61,13 +68,15 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				06C402372F11E82D00FAE47B /* DonatePrice */,
+				06C402372F11E82D00FAE47B /* ReAppraise */,
 			);
-			name = DonatePrice;
+			name = ReAppraise;
 			packageProductDependencies = (
+				0690D23A2F147523000357BF /* FirebaseCore */,
+				0690D23C2F147523000357BF /* FirebaseFunctions */,
 			);
-			productName = DonatePrice;
-			productReference = 06C402352F11E82D00FAE47B /* DonatePrice.app */;
+			productName = ReAppraise;
+			productReference = 06C402352F11E82D00FAE47B /* ReAppraise.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +94,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 06C402302F11E82D00FAE47B /* Build configuration list for PBXProject "DonatePrice" */;
+			buildConfigurationList = 06C402302F11E82D00FAE47B /* Build configuration list for PBXProject "ReAppraise" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -94,12 +103,15 @@
 			);
 			mainGroup = 06C4022C2F11E82D00FAE47B;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0690D2392F147523000357BF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 06C402362F11E82D00FAE47B /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				06C402342F11E82D00FAE47B /* DonatePrice */,
+				06C402342F11E82D00FAE47B /* ReAppraise */,
 			);
 		};
 /* End PBXProject section */
@@ -251,8 +263,11 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JYG5XB3BR3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "ReAppraise uses the camera to photograph items for valuation.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "ReAppraise uses selected photos to estimate item values.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -263,7 +278,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ape.DonatePrice;
+				PRODUCT_BUNDLE_IDENTIFIER = ape.ReAppraise;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -282,8 +297,11 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JYG5XB3BR3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "ReAppraise uses the camera to photograph items for valuation.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "ReAppraise uses selected photos to estimate item values.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -294,7 +312,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ape.DonatePrice;
+				PRODUCT_BUNDLE_IDENTIFIER = ape.ReAppraise;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -309,7 +327,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		06C402302F11E82D00FAE47B /* Build configuration list for PBXProject "DonatePrice" */ = {
+		06C402302F11E82D00FAE47B /* Build configuration list for PBXProject "ReAppraise" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				06C4023E2F11E82E00FAE47B /* Debug */,
@@ -318,7 +336,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		06C402402F11E82E00FAE47B /* Build configuration list for PBXNativeTarget "DonatePrice" */ = {
+		06C402402F11E82E00FAE47B /* Build configuration list for PBXNativeTarget "ReAppraise" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				06C402412F11E82E00FAE47B /* Debug */,
@@ -328,6 +346,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0690D2392F147523000357BF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0690D23A2F147523000357BF /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0690D2392F147523000357BF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		0690D23C2F147523000357BF /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0690D2392F147523000357BF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 06C4022D2F11E82D00FAE47B /* Project object */;
 }
